@@ -1,0 +1,5 @@
+site_name: "macOS Open & Save Dialog Folder Memory Guide"
+nav:
+  - Overview: index.md
+theme:
+  name: readthedocs
